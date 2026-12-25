@@ -2,6 +2,8 @@
 
 把白沙嘉序的 1.35 m 剖切样板间做成一个**可交互装修设计器**，并在官方设计器之上加一间“**绿色电器实验室**”：从当前方案里实时读取房间、家具家电与灯具点位，按房间估算年度用电、电费、碳排放与峰值负荷，比较基础／绿色情景，试算光伏抵扣。
 
+**在线体验（GitHub Pages）：** <https://deliluo-long.github.io/baisha-jiaxu-green-designer/>
+
 ![绿色电器实验室 · 桌面端总览](docs/qa/screenshots/02-green-overview-desktop.png)
 
 > 这是基于公开户型资料、剖切重建模型和典型用电假设做的**概念测试**。不是实测户型、不是电表计量、不是能效认证、不是电气施工图。可在页面里查看“口径与参数”和三处“批注”。
@@ -20,6 +22,7 @@
 
 ## 立即打开
 
+- 在线页面：<https://deliluo-long.github.io/baisha-jiaxu-green-designer/>；源码仓库：<https://github.com/deliluo-long/baisha-jiaxu-green-designer>。
 单文件成品：[baisha-jiaxu-green-designer.html](baisha-jiaxu-green-designer.html)，双击即可离线打开（文件约 2.19 MiB，设计师、CSS、JS 均已内联）。
 打包版：[dist/baisha-jiaxu-green-designer-bundle.zip](dist/baisha-jiaxu-green-designer-bundle.zip)（含成品、规格、脚本、文档与验收证据）。
 
