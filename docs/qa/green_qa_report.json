@@ -1,0 +1,530 @@
+{
+  "html": "baisha-jiaxu-green-designer.html",
+  "checks": [
+    {
+      "name": "designer_ready_without_debug_query",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "official_spec_checks_zero_error_warn",
+      "pass": true,
+      "details": {
+        "infoCount": 3,
+        "blocking": []
+      }
+    },
+    {
+      "name": "six_rooms_42_furniture_loaded",
+      "pass": true,
+      "details": [
+        [
+          "客餐厨",
+          55.46
+        ],
+        [
+          "生活阳台",
+          2.35
+        ],
+        [
+          "公卫",
+          5.51
+        ],
+        [
+          "次卧",
+          10.04
+        ],
+        [
+          "主卫",
+          4.7
+        ],
+        [
+          "主卧",
+          17.46
+        ]
+      ]
+    },
+    {
+      "name": "open_button_inside_desktop_viewport",
+      "pass": true,
+      "details": {
+        "x": 1188.140625,
+        "y": 9.5,
+        "w": 90,
+        "h": 32
+      }
+    },
+    {
+      "name": "open_button_does_not_overlap_topbar_controls",
+      "pass": true,
+      "details": [
+        {
+          "id": "gxOpenBtn",
+          "r": [
+            1188.140625,
+            1278.140625
+          ]
+        },
+        {
+          "id": "quoteBtn",
+          "r": [
+            1286.140625,
+            1354.140625
+          ]
+        },
+        {
+          "id": "saveBtn",
+          "r": [
+            1362.140625,
+            1430.140625
+          ]
+        }
+      ]
+    },
+    {
+      "name": "header_title_sits_above_ribbon",
+      "pass": true,
+      "details": {
+        "subtitleBottom": 119.328125,
+        "ribbonTop": 137.328125
+      }
+    },
+    {
+      "name": "panel_uses_full_viewport_height",
+      "pass": true,
+      "details": {
+        "x": 750,
+        "y": 0,
+        "width": 850,
+        "height": 960,
+        "top": 0,
+        "right": 1600,
+        "bottom": 960,
+        "left": 750
+      }
+    },
+    {
+      "name": "snapshot_schema_and_scenario",
+      "pass": true,
+      "details": {
+        "scenario": "green",
+        "devices": 19
+      }
+    },
+    {
+      "name": "green_preset_saves_more_than_baseline",
+      "pass": true,
+      "details": {
+        "green": 3156.9,
+        "base": 5052.8
+      }
+    },
+    {
+      "name": "big_number_matches_snapshot",
+      "pass": true,
+      "details": {
+        "dom": 3157,
+        "snapshot": 3156.9
+      }
+    },
+    {
+      "name": "overview_has_eight_room_rows",
+      "pass": true,
+      "details": [
+        "客餐厨\n55.5 m²\n1,320\nkWh · 42%",
+        "生活阳台\n2.3 m²\n181\nkWh · 6%",
+        "公卫\n5.5 m²\n75\nkWh · 2%",
+        "次卧\n10.0 m²\n551\nkWh · 17%",
+        "主卫\n4.7 m²\n75\nkWh · 2%",
+        "主卧\n17.5 m²\n578\nkWh · 18%",
+        "全屋热水\n全屋归集\n299\nkWh · 9%",
+        "全屋公共\n全屋归集\n79\nkWh · 2%"
+      ]
+    },
+    {
+      "name": "no_nan_or_undefined_in_ui",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "switch_to_base_updates_metrics",
+      "pass": true,
+      "details": {
+        "scenario": "base",
+        "kwh": 5052.8
+      }
+    },
+    {
+      "name": "solar_slider_updates_energy_cost_carbon",
+      "pass": true,
+      "details": {
+        "beforeCost": 2051.96,
+        "afterCost": 647.96,
+        "cleanSharePct": 68.4
+      }
+    },
+    {
+      "name": "appliance_tab_lists_all_devices",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "room_filter_limits_to_living_balcony",
+      "pass": true,
+      "details": [
+        "洗衣机",
+        "烘干机",
+        "照明"
+      ]
+    },
+    {
+      "name": "editing_washer_power_recomputes",
+      "pass": true,
+      "details": {
+        "power": 2000,
+        "annualBefore": 3156.9,
+        "annualAfter": 3185.5
+      }
+    },
+    {
+      "name": "device_customisation_marked",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "unchecking_device_removes_its_energy",
+      "pass": true,
+      "details": {
+        "annual": 3118.4
+      }
+    },
+    {
+      "name": "reset_scenario_restores_green_preset",
+      "pass": true,
+      "details": {
+        "annual": 3156.9
+      }
+    },
+    {
+      "name": "tariff_field_updates_cost_not_consumption",
+      "pass": true,
+      "details": {
+        "cost": 996.86,
+        "netKwh": 996.9
+      }
+    },
+    {
+      "name": "reset_globals_restores_defaults",
+      "pass": true,
+      "details": {
+        "price": 0.65,
+        "carbonFactor": 0.5568,
+        "pvKwh": 0,
+        "pvSelfUseRatio": 0.9
+      }
+    },
+    {
+      "name": "export_download_is_valid_scenario_json",
+      "pass": true,
+      "details": {
+        "path": "docs/qa/exported-scenario.json",
+        "devices": 19
+      }
+    },
+    {
+      "name": "escape_closes_dialog",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "state_persists_after_reopen",
+      "pass": true,
+      "details": {
+        "price": 0.8,
+        "carbonFactor": 0.5568,
+        "pvKwh": 0,
+        "pvSelfUseRatio": 0.9
+      }
+    },
+    {
+      "name": "state_persists_after_reload",
+      "pass": true,
+      "details": {
+        "price": 0.8,
+        "carbonFactor": 0.5568,
+        "pvKwh": 0,
+        "pvSelfUseRatio": 0.9
+      }
+    },
+    {
+      "name": "green_lab_syncs_added_designer_appliance",
+      "pass": true,
+      "details": {
+        "before": 19,
+        "after": 20,
+        "newKwh": 32.8
+      }
+    },
+    {
+      "name": "desktop_console_error_count_zero",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "desktop_1280_no_overflow_and_header_clear",
+      "pass": true,
+      "details": {
+        "title": {
+          "x": 461,
+          "y": 47.59375,
+          "width": 652,
+          "height": 45.59375,
+          "top": 47.59375,
+          "right": 1113,
+          "bottom": 93.1875,
+          "left": 461
+        },
+        "ribbon": {
+          "x": 431,
+          "y": 137.328125,
+          "width": 833,
+          "height": 350.125,
+          "top": 137.328125,
+          "right": 1264,
+          "bottom": 487.453125,
+          "left": 431
+        },
+        "open": {
+          "x": 868.140625,
+          "y": 9.5,
+          "width": 90,
+          "height": 32,
+          "top": 9.5,
+          "right": 958.140625,
+          "bottom": 41.5,
+          "left": 868.140625
+        },
+        "sheet": {
+          "x": 430,
+          "y": 0,
+          "width": 850,
+          "height": 800,
+          "top": 0,
+          "right": 1280,
+          "bottom": 800,
+          "left": 430
+        },
+        "sw": 833,
+        "cw": 833,
+        "doc": 1280,
+        "view": 1280
+      }
+    },
+    {
+      "name": "desktop_1280_console_error_count_zero",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "open_button_visible_on_mobile",
+      "pass": true,
+      "details": {
+        "x": 45,
+        "y": 84,
+        "w": 33,
+        "h": 32,
+        "vw": 390,
+        "vh": 844
+      }
+    },
+    {
+      "name": "mobile_390_no_horizontal_overflow",
+      "pass": true,
+      "details": {
+        "view": 390,
+        "doc": 390,
+        "sheetWidth": 390,
+        "sheetLeft": 0,
+        "scrollWidth": 389,
+        "clientWidth": 389,
+        "bad": []
+      }
+    },
+    {
+      "name": "mobile_header_not_overlapped",
+      "pass": true,
+      "details": {
+        "title": {
+          "x": 15,
+          "y": 40.59375,
+          "width": 250,
+          "height": 33.046875,
+          "top": 40.59375,
+          "right": 265,
+          "bottom": 73.640625,
+          "left": 15
+        },
+        "ribbon": {
+          "x": 0,
+          "y": 109.234375,
+          "width": 389,
+          "height": 401.796875,
+          "top": 109.234375,
+          "right": 389,
+          "bottom": 511.03125,
+          "left": 0
+        },
+        "sheet": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      }
+    },
+    {
+      "name": "mobile_appliance_table_fits",
+      "pass": true,
+      "details": {
+        "view": 390,
+        "doc": 390,
+        "sheetWidth": 390,
+        "sheetLeft": 0,
+        "scrollWidth": 389,
+        "clientWidth": 389,
+        "bad": []
+      }
+    },
+    {
+      "name": "mobile_parameters_fit",
+      "pass": true,
+      "details": {
+        "view": 390,
+        "doc": 390,
+        "sheetWidth": 390,
+        "sheetLeft": 0,
+        "scrollWidth": 389,
+        "clientWidth": 389,
+        "bad": []
+      }
+    },
+    {
+      "name": "mobile_console_error_count_zero",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "01-designer-desktop.png",
+    "02-green-overview-desktop.png",
+    "03-green-appliances-desktop.png",
+    "04-green-appliance-edited-desktop.png",
+    "05-green-parameters-desktop.png",
+    "06-green-overview-after-reset.png",
+    "07-green-overview-1280.png",
+    "08-green-overview-mobile.png",
+    "09-green-appliances-mobile.png",
+    "10-green-parameters-mobile.png"
+  ],
+  "evidence": {
+    "designer": {
+      "rooms": [
+        [
+          "客餐厨",
+          55.46
+        ],
+        [
+          "生活阳台",
+          2.35
+        ],
+        [
+          "公卫",
+          5.51
+        ],
+        [
+          "次卧",
+          10.04
+        ],
+        [
+          "主卫",
+          4.7
+        ],
+        [
+          "主卧",
+          17.46
+        ]
+      ],
+      "furniture": 42,
+      "elec": 92,
+      "openBtn": {
+        "x": 1188.140625,
+        "y": 9.5,
+        "w": 90,
+        "h": 32
+      },
+      "topButtons": [
+        {
+          "id": "gxOpenBtn",
+          "r": [
+            1188.140625,
+            1278.140625
+          ]
+        },
+        {
+          "id": "quoteBtn",
+          "r": [
+            1286.140625,
+            1354.140625
+          ]
+        },
+        {
+          "id": "saveBtn",
+          "r": [
+            1362.140625,
+            1430.140625
+          ]
+        }
+      ]
+    },
+    "green_default": {
+      "annualKwh": 3156.9,
+      "netPurchasedKwh": 3156.9,
+      "annualCostCny": 2051.96,
+      "annualCarbonKgCo2e": 1757.7,
+      "peakKw": 1.069,
+      "peakHour": 21,
+      "cleanSharePct": 0,
+      "intensityKwhPerM2": 33.05
+    },
+    "base_default": {
+      "annualKwh": 5052.8,
+      "netPurchasedKwh": 5052.8,
+      "annualCostCny": 3284.34,
+      "annualCarbonKgCo2e": 2813.4,
+      "peakKw": 1.694,
+      "peakHour": 21,
+      "cleanSharePct": 0,
+      "intensityKwhPerM2": 52.9
+    },
+    "with_2400kwh_pv": {
+      "annualKwh": 3156.9,
+      "netPurchasedKwh": 996.9,
+      "annualCostCny": 647.96,
+      "annualCarbonKgCo2e": 555.1,
+      "peakKw": 1.069,
+      "peakHour": 21,
+      "cleanSharePct": 68.4,
+      "intensityKwhPerM2": 33.05
+    },
+    "main_errors": []
+  },
+  "summary": {
+    "passed": 36,
+    "failed": 0
+  }
+}

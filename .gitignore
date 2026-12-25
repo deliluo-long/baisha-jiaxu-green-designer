@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.build_walls.json
+docs/qa/server.*.log
+.DS_Store
+Thumbs.db

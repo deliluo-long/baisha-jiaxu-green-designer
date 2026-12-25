@@ -1,0 +1,56 @@
+{
+ "file": "baisha-jiaxu-green-designer.html",
+ "gpu": {
+  "renderer": "ANGLE (AMD, AMD Radeon 780M Graphics (0x000015BF) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "software": false
+ },
+ "soft": false,
+ "results": [
+  {
+   "name": "屏幕 1280×720：2D / 3D 按钮不挤不叠",
+   "group": "screen",
+   "ok": true,
+   "unverified": false,
+   "msg": "",
+   "ms": 47822,
+   "shot": ""
+  },
+  {
+   "name": "屏幕 1366×768：2D / 3D 按钮不挤不叠",
+   "group": "screen",
+   "ok": true,
+   "unverified": false,
+   "msg": "",
+   "ms": 9674,
+   "shot": ""
+  },
+  {
+   "name": "屏幕 1440×900：2D / 3D 按钮不挤不叠",
+   "group": "screen",
+   "ok": true,
+   "unverified": false,
+   "msg": "",
+   "ms": 9662,
+   "shot": ""
+  },
+  {
+   "name": "屏幕 1920×1080：2D / 3D 按钮不挤不叠",
+   "group": "screen",
+   "ok": true,
+   "unverified": false,
+   "msg": "",
+   "ms": 10383,
+   "shot": ""
+  },
+  {
+   "name": "手机：直接用手机尺寸打开（平面在屏幕内、抽屉面板）",
+   "group": "screen",
+   "ok": true,
+   "unverified": false,
+   "msg": "",
+   "ms": 49511,
+   "shot": ""
+  }
+ ],
+ "errors": []
+}

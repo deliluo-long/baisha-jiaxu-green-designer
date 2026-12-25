@@ -1,0 +1,294 @@
+{
+  "schema": "house-green-appliance-lab/1.0",
+  "generatedAt": "2026-12-25T11:47:35.252Z",
+  "project": "白沙嘉序 · 剖切样板间绿色装修实验",
+  "note": "Conceptual scenario estimate. Not metered energy, a certified rating, or electrical design.",
+  "scenario": "green",
+  "assumptions": {
+    "price": 0.65,
+    "carbonFactor": 0.5568,
+    "pvKwh": 0,
+    "pvSelfUseRatio": 0.9
+  },
+  "totals": {
+    "annualKwh": 3156.9,
+    "netPurchasedKwh": 3156.9,
+    "annualCostCny": 2051.96,
+    "annualCarbonKgCo2e": 1757.7,
+    "peakKw": 1.069,
+    "peakHour": 21,
+    "cleanSharePct": 0,
+    "intensityKwhPerM2": 33.05
+  },
+  "baselineAnnualKwh": 5052.8,
+  "greenAnnualKwh": 3156.9,
+  "rooms": [
+    {
+      "name": "客餐厨",
+      "areaM2": 55.4639,
+      "annualKwh": 1319.6,
+      "costCny": 857.72,
+      "carbonKgCo2e": 734.7
+    },
+    {
+      "name": "生活阳台",
+      "areaM2": 2.349,
+      "annualKwh": 180.9,
+      "costCny": 117.61,
+      "carbonKgCo2e": 100.7
+    },
+    {
+      "name": "公卫",
+      "areaM2": 5.5094,
+      "annualKwh": 74.7,
+      "costCny": 48.54,
+      "carbonKgCo2e": 41.6
+    },
+    {
+      "name": "次卧",
+      "areaM2": 10.0386,
+      "annualKwh": 551.1,
+      "costCny": 358.25,
+      "carbonKgCo2e": 306.9
+    },
+    {
+      "name": "主卫",
+      "areaM2": 4.6982,
+      "annualKwh": 74.7,
+      "costCny": 48.54,
+      "carbonKgCo2e": 41.6
+    },
+    {
+      "name": "主卧",
+      "areaM2": 17.4632,
+      "annualKwh": 578,
+      "costCny": 375.71,
+      "carbonKgCo2e": 321.8
+    },
+    {
+      "name": "全屋热水",
+      "areaM2": 0,
+      "annualKwh": 299,
+      "costCny": 194.36,
+      "carbonKgCo2e": 166.5
+    },
+    {
+      "name": "全屋公共",
+      "areaM2": 0,
+      "annualKwh": 78.8,
+      "costCny": 51.25,
+      "carbonKgCo2e": 43.9
+    }
+  ],
+  "devices": [
+    {
+      "id": "d838hl0r",
+      "label": "空调",
+      "room": "room:a0oz0cpo",
+      "enabled": true,
+      "powerW": 680,
+      "equivalentHoursPerDay": 4.8,
+      "daysPerYear": 160,
+      "standbyW": 0.6,
+      "annualKwh": 527.5
+    },
+    {
+      "id": "oj1iy0hw",
+      "label": "冰箱",
+      "room": "room:a0oz0cpo",
+      "enabled": true,
+      "powerW": 105,
+      "equivalentHoursPerDay": 6.6,
+      "daysPerYear": 365,
+      "standbyW": 0,
+      "annualKwh": 252.9
+    },
+    {
+      "id": "pk302bq7",
+      "label": "烟机灶具",
+      "room": "room:a0oz0cpo",
+      "enabled": true,
+      "powerW": 1550,
+      "equivalentHoursPerDay": 0.55,
+      "daysPerYear": 340,
+      "standbyW": 0.5,
+      "annualKwh": 294.2
+    },
+    {
+      "id": "lights:room:a0oz0cpo",
+      "label": "照明",
+      "room": "room:a0oz0cpo",
+      "enabled": true,
+      "powerW": 107,
+      "equivalentHoursPerDay": 3.2,
+      "daysPerYear": 365,
+      "standbyW": 0.3,
+      "annualKwh": 127.6
+    },
+    {
+      "id": "yvsu6gs2",
+      "label": "电视",
+      "room": "room:a0oz0cpo",
+      "enabled": true,
+      "powerW": 85,
+      "equivalentHoursPerDay": 2.2,
+      "daysPerYear": 350,
+      "standbyW": 0.35,
+      "annualKwh": 68.5
+    },
+    {
+      "id": "oyyf46lm",
+      "label": "蒸烤箱",
+      "room": "room:a0oz0cpo",
+      "enabled": true,
+      "powerW": 1850,
+      "equivalentHoursPerDay": 0.2,
+      "daysPerYear": 120,
+      "standbyW": 0.5,
+      "annualKwh": 48.8
+    },
+    {
+      "id": "pijh5jpg:washer",
+      "label": "洗衣机",
+      "room": "room:ee8pj92z",
+      "enabled": true,
+      "powerW": 1500,
+      "equivalentHoursPerDay": 0.26,
+      "daysPerYear": 220,
+      "standbyW": 0.5,
+      "annualKwh": 90.2
+    },
+    {
+      "id": "pijh5jpg:dryer",
+      "label": "烘干机",
+      "room": "room:ee8pj92z",
+      "enabled": true,
+      "powerW": 560,
+      "equivalentHoursPerDay": 0.7,
+      "daysPerYear": 160,
+      "standbyW": 0.5,
+      "annualKwh": 67.1
+    },
+    {
+      "id": "lights:room:ee8pj92z",
+      "label": "照明",
+      "room": "room:ee8pj92z",
+      "enabled": true,
+      "powerW": 18,
+      "equivalentHoursPerDay": 3.2,
+      "daysPerYear": 365,
+      "standbyW": 0.3,
+      "annualKwh": 23.7
+    },
+    {
+      "id": "mm615dpx",
+      "label": "风暖浴霸",
+      "room": "room:r9lm4evs",
+      "enabled": true,
+      "powerW": 1800,
+      "equivalentHoursPerDay": 0.22,
+      "daysPerYear": 120,
+      "standbyW": 0.4,
+      "annualKwh": 51
+    },
+    {
+      "id": "lights:room:r9lm4evs",
+      "label": "照明",
+      "room": "room:r9lm4evs",
+      "enabled": true,
+      "powerW": 18,
+      "equivalentHoursPerDay": 3.2,
+      "daysPerYear": 365,
+      "standbyW": 0.3,
+      "annualKwh": 23.7
+    },
+    {
+      "id": "cfomb34h",
+      "label": "空调",
+      "room": "room:r9l1le29",
+      "enabled": true,
+      "powerW": 680,
+      "equivalentHoursPerDay": 4.8,
+      "daysPerYear": 160,
+      "standbyW": 0.6,
+      "annualKwh": 527.5
+    },
+    {
+      "id": "lights:room:r9l1le29",
+      "label": "照明",
+      "room": "room:r9l1le29",
+      "enabled": true,
+      "powerW": 18,
+      "equivalentHoursPerDay": 3.2,
+      "daysPerYear": 365,
+      "standbyW": 0.3,
+      "annualKwh": 23.7
+    },
+    {
+      "id": "6n2mhoa0",
+      "label": "风暖浴霸",
+      "room": "room:lwzco8px",
+      "enabled": true,
+      "powerW": 1800,
+      "equivalentHoursPerDay": 0.22,
+      "daysPerYear": 120,
+      "standbyW": 0.4,
+      "annualKwh": 51
+    },
+    {
+      "id": "lights:room:lwzco8px",
+      "label": "照明",
+      "room": "room:lwzco8px",
+      "enabled": true,
+      "powerW": 18,
+      "equivalentHoursPerDay": 3.2,
+      "daysPerYear": 365,
+      "standbyW": 0.3,
+      "annualKwh": 23.7
+    },
+    {
+      "id": "a2tzfwk0",
+      "label": "空调",
+      "room": "room:x197zlob",
+      "enabled": true,
+      "powerW": 680,
+      "equivalentHoursPerDay": 4.8,
+      "daysPerYear": 160,
+      "standbyW": 0.6,
+      "annualKwh": 527.5
+    },
+    {
+      "id": "lights:room:x197zlob",
+      "label": "照明",
+      "room": "room:x197zlob",
+      "enabled": true,
+      "powerW": 41,
+      "equivalentHoursPerDay": 3.2,
+      "daysPerYear": 365,
+      "standbyW": 0.3,
+      "annualKwh": 50.5
+    },
+    {
+      "id": "2y10cmk2",
+      "label": "电热水器",
+      "room": "global:hotwater",
+      "enabled": true,
+      "powerW": 1600,
+      "equivalentHoursPerDay": 0.5,
+      "daysPerYear": 365,
+      "standbyW": 0.8,
+      "annualKwh": 299
+    },
+    {
+      "id": "baseline:network",
+      "label": "路由 / 光猫",
+      "room": "global:common",
+      "enabled": true,
+      "powerW": 9,
+      "equivalentHoursPerDay": 24,
+      "daysPerYear": 365,
+      "standbyW": 0,
+      "annualKwh": 78.8
+    }
+  ]
+}
